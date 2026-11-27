@@ -1,0 +1,1 @@
+{"name":"saigon-vietnamese","private":true,"type":"module","scripts":{"audio":"node scripts/generate-audio.mjs","verify":"node scripts/verify.mjs"}}

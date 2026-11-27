@@ -1,0 +1,338 @@
+[
+  {
+    "id": "morning",
+    "level": "A1",
+    "title": "一杯街边咖啡",
+    "tip": "阅读目标：找出时间和活动。关注 mỗi sáng、sau đó、trước khi。",
+    "rows": [
+      [
+        "Mỗi sáng, Lan dậy lúc sáu giờ. Lan ăn sáng ở nhà, rồi đi bộ ra đầu hẻm.",
+        "每天早上，兰六点起床。她在家吃早餐，然后走到巷口。"
+      ],
+      [
+        "Ở đầu hẻm có một quán cà phê nhỏ. Lan thường mua một ly cà phê sữa đá mang đi.",
+        "巷口有一家小咖啡店。兰通常买一杯冰牛奶咖啡带走。"
+      ],
+      [
+        "Sau đó, Lan đi làm bằng xe buýt. Trước khi lên xe, Lan nhắn tin cho mẹ.",
+        "之后，兰坐公交车去上班。上车前，她给妈妈发消息。"
+      ]
+    ],
+    "quiz": [
+      [
+        "兰在哪里吃早餐？",
+        [
+          "在家",
+          "在咖啡店",
+          "在公交站"
+        ],
+        0,
+        "ăn sáng ở nhà 是在家吃早餐。"
+      ],
+      [
+        "兰上车前做什么？",
+        [
+          "给妈妈发消息",
+          "打电话给朋友",
+          "买早餐"
+        ],
+        0,
+        "Trước khi lên xe 指上车以前。"
+      ]
+    ]
+  },
+  {
+    "id": "room",
+    "level": "A1",
+    "title": "我住的房间",
+    "tip": "阅读目标：识别家具、位置和否定句。关注 bên cạnh、trước và không có。",
+    "rows": [
+      [
+        "Mình ở trong một căn phòng nhỏ gần trường. Trong phòng có một cái giường, một cái bàn và hai cái ghế.",
+        "我住在学校附近的一间小房间里。房里有一张床、一张桌子和两把椅子。"
+      ],
+      [
+        "Cái bàn ở bên cạnh cửa sổ. Trước cửa phòng có một chậu cây nhỏ.",
+        "桌子在窗边。房门前有一小盆植物。"
+      ],
+      [
+        "Phòng không có tủ lạnh, nhưng ở dưới nhà có một cái tủ lạnh dùng chung.",
+        "房里没有冰箱，不过楼下有一台公用冰箱。"
+      ]
+    ],
+    "quiz": [
+      [
+        "桌子在哪里？",
+        [
+          "在窗边",
+          "在房门外",
+          "在床上"
+        ],
+        0,
+        "bên cạnh cửa sổ 指窗边。"
+      ],
+      [
+        "房间里缺少什么？",
+        [
+          "冰箱",
+          "桌子",
+          "椅子"
+        ],
+        0,
+        "không có tủ lạnh 表示没有冰箱。"
+      ]
+    ]
+  },
+  {
+    "id": "hours",
+    "level": "A1",
+    "title": "图书馆公告",
+    "tip": "阅读目标：在公告中找出开放日期、时间和要求。",
+    "rows": [
+      [
+        "Thư viện mở cửa từ thứ Hai đến thứ Sáu, từ tám giờ sáng đến sáu giờ chiều.",
+        "图书馆周一至周五开放，从早上八点到下午六点。"
+      ],
+      [
+        "Thứ Bảy, thư viện chỉ mở cửa buổi sáng. Chủ nhật thư viện đóng cửa.",
+        "周六，图书馆只在上午开放。周日闭馆。"
+      ],
+      [
+        "Bạn nhớ mang theo thẻ sinh viên khi đến mượn sách nhé.",
+        "来借书时记得带学生证。"
+      ]
+    ],
+    "quiz": [
+      [
+        "周六何时开放？",
+        [
+          "上午",
+          "下午",
+          "全天"
+        ],
+        0,
+        "chỉ mở cửa buổi sáng 指只在上午开放。"
+      ],
+      [
+        "借书要带什么？",
+        [
+          "学生证",
+          "图书",
+          "现金"
+        ],
+        0,
+        "thẻ sinh viên 是学生证。"
+      ]
+    ]
+  },
+  {
+    "id": "market-day",
+    "level": "A1",
+    "title": "周末逛市场",
+    "tip": "阅读目标：读懂购买清单，分清物品和数量。",
+    "rows": [
+      [
+        "Chiều thứ Bảy, Huy đi chợ với em gái. Hai anh em mua một ký cam, nửa ký xoài và một bó rau.",
+        "周六下午，辉和妹妹去市场。兄妹俩买了一公斤橙子、半公斤芒果和一把菜。"
+      ],
+      [
+        "Huy muốn mua thêm chuối, nhưng quầy trái cây hết chuối rồi.",
+        "辉还想买香蕉，但水果摊的香蕉已经卖完了。"
+      ],
+      [
+        "Trên đường về nhà, hai anh em ghé mua bánh mì cho ba má.",
+        "回家路上，兄妹俩顺路买越式法棍给爸妈。"
+      ]
+    ],
+    "quiz": [
+      [
+        "哪种水果卖完了？",
+        [
+          "香蕉",
+          "橙子",
+          "芒果"
+        ],
+        0,
+        "hết chuối rồi 是香蕉卖完了。"
+      ],
+      [
+        "他们买了多少芒果？",
+        [
+          "半公斤",
+          "一公斤",
+          "两公斤"
+        ],
+        0,
+        "nửa ký 表示半公斤。"
+      ]
+    ]
+  },
+  {
+    "id": "trip",
+    "level": "A2",
+    "title": "第一次去芹苴",
+    "tip": "阅读目标：顺时间理清旅行计划和变化。关注 vì、nên、tuy… nhưng…。",
+    "rows": [
+      [
+        "Cuối tuần trước, Phương và một người bạn đi Cần Thơ. Hai người định đi chợ nổi vào sáng Chủ nhật, nhưng tối thứ Bảy trời mưa rất lớn.",
+        "上周末，芳和一位朋友去了芹苴。两人本打算周日早上去水上市场，但周六晚上下了很大的雨。"
+      ],
+      [
+        "Vì chưa biết chuyến tàu sáng có chạy không, Phương gọi hỏi chỗ bán vé. Họ nói tàu vẫn chạy, nên hai người dậy sớm để ra bến đúng giờ.",
+        "因为还不知道早班船开不开，芳打给售票处询问。对方说船照常开，于是两人早起准时到码头。"
+      ],
+      [
+        "Tuy chợ không đông như Phương nghĩ, nhưng cô vẫn thích chuyến đi vì được ăn sáng trên ghe và ngắm mặt trời lên.",
+        "虽然市场没有芳想的那么热闹，但她还是喜欢这趟旅行，因为能在小船上吃早餐、看日出。"
+      ]
+    ],
+    "quiz": [
+      [
+        "芳为什么给售票处打电话？",
+        [
+          "确认早班船是否开",
+          "取消预订",
+          "询问早餐价格"
+        ],
+        0,
+        "có chạy không 是问船是否运行。"
+      ],
+      [
+        "市场和芳想象的一样热闹吗？",
+        [
+          "没有她想的热闹",
+          "一样热闹",
+          "更热闹"
+        ],
+        0,
+        "không đông như… 意为没有……那样人多。"
+      ]
+    ]
+  },
+  {
+    "id": "commute",
+    "level": "A2",
+    "title": "换一种方式上班",
+    "tip": "阅读目标：识别比较句及优缺点。关注 … hơn、mất… 和 mặc dù。",
+    "rows": [
+      [
+        "Trước đây, Minh đi làm bằng xe máy mỗi ngày. Từ nhà tới công ty chỉ có sáu cây số, nhưng giờ cao điểm thường rất kẹt xe.",
+        "以前，明每天骑摩托车上班。家到公司只有六公里，但高峰期经常堵车。"
+      ],
+      [
+        "Tháng này Minh thử đi xe buýt ba ngày một tuần. Đi xe buýt mất nhiều thời gian hơn, nhưng Minh có thể đọc sách và đỡ mệt hơn.",
+        "这个月明试着每周坐三天公交上班。坐公交耗时更多，但明可以看书，人也没那么累。"
+      ],
+      [
+        "Mặc dù có hôm phải đứng suốt đường đi, Minh vẫn muốn giữ thói quen này vì điểm dừng nằm ngay trước công ty.",
+        "尽管有时一路都得站着，明仍想保持这个习惯，因为公交站就在公司门前。"
+      ]
+    ],
+    "quiz": [
+      [
+        "坐公交的一个好处是什么？",
+        [
+          "可以看书",
+          "更快",
+          "总有座位"
+        ],
+        0,
+        "Minh có thể đọc sách 是明可以看书。"
+      ],
+      [
+        "公交站在哪里？",
+        [
+          "公司门前",
+          "明家门前",
+          "市场后面"
+        ],
+        0,
+        "ngay trước công ty 是就在公司前。"
+      ]
+    ]
+  },
+  {
+    "id": "neighbor",
+    "level": "A2",
+    "title": "给邻居的留言",
+    "tip": "阅读目标：读懂请求和条件。关注 nếu… thì…、nhờ 和 khỏi。",
+    "rows": [
+      [
+        "Chị Hương ơi, chiều nay em về trễ vì có cuộc họp ở công ty. Nếu có người giao hàng tới trước sáu giờ, chị nhận giùm em một gói nhỏ được không?",
+        "香姐，我今天下午要开会，所以回去得晚。如果快递员六点前到，可以帮我收一个小包裹吗？"
+      ],
+      [
+        "Em đã trả tiền rồi nên chị khỏi trả thêm gì. Em sẽ ghé lấy sau khi về tới nhà.",
+        "我已经付钱了，您不用再付任何费用。我到家后会顺路过去取。"
+      ],
+      [
+        "Nếu không tiện thì chị cứ nhắn cho em. Cảm ơn chị nhiều!",
+        "如果不方便，您就给我发消息吧。太谢谢您了！"
+      ]
+    ],
+    "quiz": [
+      [
+        "邻居需要替对方付钱吗？",
+        [
+          "不用",
+          "需要付全款",
+          "只付运费"
+        ],
+        0,
+        "khỏi trả thêm gì 表示不用额外付费。"
+      ],
+      [
+        "发留言的人为什么会晚回家？",
+        [
+          "公司有会议",
+          "要去市场",
+          "要等快递员"
+        ],
+        0,
+        "vì có cuộc họp ở công ty 说明原因是公司有会议。"
+      ]
+    ]
+  },
+  {
+    "id": "cooking",
+    "level": "A2",
+    "title": "在家做一顿晚饭",
+    "tip": "阅读目标：复述做饭步骤以及计划改变的原因。",
+    "rows": [
+      [
+        "Tối qua, An định gọi đồ ăn về nhà. Khi mở tủ lạnh, An thấy vẫn còn cơm nguội, hai quả trứng và một ít rau.",
+        "昨晚，安打算叫外卖。打开冰箱时，她发现还有剩米饭、两个鸡蛋和一点菜。"
+      ],
+      [
+        "Thay vì gọi đồ ăn, An rửa rau, đánh trứng rồi làm cơm chiên. An cho rau vào sau cùng để rau không bị mềm quá.",
+        "安改成洗菜、打鸡蛋，然后炒饭。她最后才放菜，以免菜变得太软。"
+      ],
+      [
+        "Bữa tối chỉ mất mười lăm phút. An để phần cơm còn lại trong hộp để hôm sau mang đi làm.",
+        "晚饭只花了十五分钟。安把剩下的饭装进盒子，留到第二天带去上班。"
+      ]
+    ],
+    "quiz": [
+      [
+        "安何时把蔬菜放进去？",
+        [
+          "最后",
+          "最开始",
+          "打鸡蛋以前"
+        ],
+        0,
+        "sau cùng 意为最后。"
+      ],
+      [
+        "安为什么把剩饭装起来？",
+        [
+          "第二天带去上班",
+          "准备送邻居",
+          "准备带去野餐"
+        ],
+        0,
+        "hôm sau mang đi làm 表示第二天带去上班。"
+      ]
+    ]
+  }
+]

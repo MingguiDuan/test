@@ -1,0 +1,462 @@
+[
+  {
+    "id": "intro",
+    "level": "A1",
+    "title": "初次见面",
+    "tip": "同辈初次交流可先尝试用 “mình / bạn”，正式或年龄有差时按情境改用 anh、chị、em。",
+    "rows": [
+      [
+        "Chào bạn! Mình tên là Mai. Còn bạn?",
+        "你好！我叫梅。你呢？"
+      ],
+      [
+        "Mình tên là Nam. Rất vui được gặp bạn.",
+        "我叫南。很高兴认识你。"
+      ],
+      [
+        "Bạn là người Việt Nam hả?",
+        "你是越南人吗？"
+      ],
+      [
+        "Ừ, mình ở Sài Gòn. Còn bạn ở đâu?",
+        "对，我住在西贡。你住哪儿？"
+      ],
+      [
+        "Mình ở Ý, nhưng bây giờ mình đang học ở đây.",
+        "我住在意大利，不过现在在这里学习。"
+      ]
+    ],
+    "quiz": [
+      [
+        "怎样询问对方住哪儿？",
+        [
+          "Bạn ở đâu?",
+          "Bạn tên gì?",
+          "Bạn khỏe không?"
+        ],
+        0,
+        "ở đâu 用于询问地点。"
+      ]
+    ]
+  },
+  {
+    "id": "coffee",
+    "level": "A1",
+    "title": "在咖啡店点单",
+    "tip": "南部常用 ly 表示一杯。加入 dạ 或 ạ 可表达礼貌。",
+    "rows": [
+      [
+        "Dạ, cho em một ly cà phê sữa đá.",
+        "您好，我要一杯冰牛奶咖啡。"
+      ],
+      [
+        "Em muốn ít đá hay nhiều đá?",
+        "你要少冰还是多冰？"
+      ],
+      [
+        "Dạ, ít đá thôi ạ. Cho em thêm một ly nước lọc.",
+        "我只要少冰。再给我一杯白水。"
+      ],
+      [
+        "Em uống ở đây hay mang đi?",
+        "在这里喝还是带走？"
+      ],
+      [
+        "Em uống ở đây ạ. Hết bao nhiêu tiền vậy chị?",
+        "我在这里喝。请问一共多少钱？"
+      ]
+    ],
+    "quiz": [
+      [
+        "顾客选择了什么？",
+        [
+          "少冰",
+          "多冰",
+          "热咖啡"
+        ],
+        0,
+        "Ít đá 意为少冰。"
+      ]
+    ]
+  },
+  {
+    "id": "market",
+    "level": "A1",
+    "title": "在市场买水果",
+    "tip": "mắc 在南部口语里可表示“贵”。bao nhiêu 一般用来询问数量或金额。",
+    "rows": [
+      [
+        "Chị ơi, xoài này bao nhiêu một ký?",
+        "姐姐，这种芒果一公斤多少钱？"
+      ],
+      [
+        "Bốn mươi ngàn một ký em ơi.",
+        "四万越南盾一公斤。"
+      ],
+      [
+        "Vậy chị cân cho em nửa ký nha.",
+        "那麻烦给我称半公斤。"
+      ],
+      [
+        "Em có mua thêm chuối không?",
+        "你还要买香蕉吗？"
+      ],
+      [
+        "Dạ thôi, em lấy xoài thôi ạ.",
+        "不用了，我只要芒果。"
+      ]
+    ],
+    "quiz": [
+      [
+        "顾客买多少芒果？",
+        [
+          "半公斤",
+          "一公斤",
+          "两公斤"
+        ],
+        0,
+        "nửa ký 是半公斤。"
+      ]
+    ]
+  },
+  {
+    "id": "directions",
+    "level": "A1",
+    "title": "问路与确认方向",
+    "tip": "以 Cho em hỏi… 开头问路。quẹo trái / quẹo phải 是南部常见说法。",
+    "rows": [
+      [
+        "Cho em hỏi, trạm xe buýt ở đâu vậy anh?",
+        "请问公交站在哪儿？"
+      ],
+      [
+        "Em đi thẳng tới ngã tư rồi quẹo phải.",
+        "直走到十字路口，然后右转。"
+      ],
+      [
+        "Có xa không anh?",
+        "远吗？"
+      ],
+      [
+        "Không xa đâu. Đi bộ chừng năm phút thôi.",
+        "不远。走路大概五分钟。"
+      ],
+      [
+        "Dạ, em cảm ơn anh.",
+        "谢谢您。"
+      ]
+    ],
+    "quiz": [
+      [
+        "到十字路口后怎么走？",
+        [
+          "右转",
+          "左转",
+          "往回走"
+        ],
+        0,
+        "quẹo phải 意为右转。"
+      ]
+    ]
+  },
+  {
+    "id": "clock",
+    "level": "A1",
+    "title": "约时间",
+    "tip": "mấy giờ 用于问几点；rưỡi 在时间表达中表示“半”。",
+    "rows": [
+      [
+        "Mai bạn rảnh lúc mấy giờ?",
+        "明天你几点有空？"
+      ],
+      [
+        "Mình rảnh lúc ba giờ rưỡi chiều.",
+        "我下午三点半有空。"
+      ],
+      [
+        "Vậy mình gặp nhau trước thư viện nha?",
+        "那我们在图书馆门口见，好吗？"
+      ],
+      [
+        "Được. Hẹn gặp bạn ngày mai!",
+        "好。明天见！"
+      ]
+    ],
+    "quiz": [
+      [
+        "什么时候见？",
+        [
+          "明天下午三点半",
+          "今天下午三点半",
+          "明天上午三点"
+        ],
+        0,
+        "mai 是明天，chiều 是下午。"
+      ]
+    ]
+  },
+  {
+    "id": "family",
+    "level": "A1",
+    "title": "介绍家人",
+    "tip": "mẹ 或南部口语 má 都可表示妈妈；称呼按本人和家庭习惯选用。",
+    "rows": [
+      [
+        "Nhà bạn có mấy người?",
+        "你家有几口人？"
+      ],
+      [
+        "Nhà mình có bốn người: ba, má, em gái và mình.",
+        "我家有四口人：爸爸、妈妈、妹妹和我。"
+      ],
+      [
+        "Em gái bạn học lớp mấy?",
+        "你妹妹上几年级？"
+      ],
+      [
+        "Em mình học lớp tám.",
+        "我妹妹上八年级。"
+      ]
+    ],
+    "quiz": [
+      [
+        "家里有几个人？",
+        [
+          "四个",
+          "三个",
+          "五个"
+        ],
+        0,
+        "bốn người 是四个人。"
+      ]
+    ]
+  },
+  {
+    "id": "medicine",
+    "level": "A2",
+    "title": "去药房",
+    "tip": "bị 用于描述身体不适，từ… đến giờ 表示从某时到现在。",
+    "rows": [
+      [
+        "Chào chị, em bị đau họng từ tối qua đến giờ.",
+        "您好，我从昨天晚上到现在一直喉咙痛。"
+      ],
+      [
+        "Em có bị sốt không?",
+        "你有发烧吗？"
+      ],
+      [
+        "Dạ không, nhưng em hơi mệt.",
+        "没发烧，不过我有点累。"
+      ],
+      [
+        "Em đã đi khám chưa?",
+        "你已经去看过医生了吗？"
+      ],
+      [
+        "Dạ chưa. Nếu ngày mai vẫn đau, em sẽ đi khám.",
+        "还没。如果明天还疼，我会去看医生。"
+      ]
+    ],
+    "quiz": [
+      [
+        "不适从何时开始？",
+        [
+          "昨天晚上",
+          "今天早上",
+          "昨天中午"
+        ],
+        0,
+        "tối qua 意为昨天晚上。"
+      ]
+    ]
+  },
+  {
+    "id": "rain",
+    "level": "A2",
+    "title": "下雨改约",
+    "tip": "hay là… 可用于提出备选方案。nếu… thì… 用于表达条件。",
+    "rows": [
+      [
+        "Trời mưa lớn quá! Bạn tới chưa?",
+        "雨太大了！你到了吗？"
+      ],
+      [
+        "Mình chưa đi. Hay là mình dời qua ngày mai?",
+        "我还没出门。要不我们改到明天？"
+      ],
+      [
+        "Ngày mai mình bận. Nếu mưa tạnh sớm thì gặp lúc sáu giờ được không?",
+        "我明天有事。如果雨早些停，六点见行吗？"
+      ],
+      [
+        "Được. Đến năm giờ mình nhắn lại cho bạn nha.",
+        "行。我五点再给你发消息。"
+      ]
+    ],
+    "quiz": [
+      [
+        "发消息确认的时间是几点？",
+        [
+          "五点",
+          "六点",
+          "七点"
+        ],
+        0,
+        "Đến năm giờ mình nhắn lại 表示五点再发消息。"
+      ]
+    ]
+  },
+  {
+    "id": "rent",
+    "level": "A2",
+    "title": "问租房细节",
+    "tip": "đã bao gồm… chưa? 用于问价格是否已经包含某项费用。",
+    "rows": [
+      [
+        "Dạ, phòng này còn cho thuê không chị?",
+        "请问这间房还出租吗？"
+      ],
+      [
+        "Còn em. Phòng ở lầu hai, có cửa sổ.",
+        "还租。房间在二楼，有窗户。"
+      ],
+      [
+        "Tiền thuê đã bao gồm điện nước chưa ạ?",
+        "租金已经包含水电费了吗？"
+      ],
+      [
+        "Giá này có tiền nước rồi. Tiền điện tính riêng nha em.",
+        "这个价格包含水费。电费另算。"
+      ],
+      [
+        "Em có thể ghé xem phòng vào chiều thứ Bảy không?",
+        "我可以星期六下午过来看房吗？"
+      ]
+    ],
+    "quiz": [
+      [
+        "什么费用需要另外支付？",
+        [
+          "电费",
+          "水费",
+          "两项都包含"
+        ],
+        0,
+        "tiền điện tính riêng 是电费另算。"
+      ]
+    ]
+  },
+  {
+    "id": "delivery",
+    "level": "A2",
+    "title": "接配送电话",
+    "tip": "nhờ… giúp… 用于请人帮忙。giùm 在南部口语中也常见。",
+    "rows": [
+      [
+        "A lô, em giao hàng. Chị có ở nhà không ạ?",
+        "喂，我是送货的。您在家吗？"
+      ],
+      [
+        "Chị đang trên đường về. Em chờ chị năm phút được không?",
+        "我正在回家路上。能等我五分钟吗？"
+      ],
+      [
+        "Dạ được. Em đang đứng trước cổng.",
+        "可以。我在大门前。"
+      ],
+      [
+        "Nếu chị về trễ, em gửi hàng ở quầy lễ tân giùm chị nha.",
+        "如果我晚到，你帮我把东西放在前台吧。"
+      ]
+    ],
+    "quiz": [
+      [
+        "若收件人晚到，货物放在哪里？",
+        [
+          "前台",
+          "门口",
+          "邻居家"
+        ],
+        0,
+        "quầy lễ tân 表示前台。"
+      ]
+    ]
+  },
+  {
+    "id": "exchange",
+    "level": "A2",
+    "title": "在商店换货",
+    "tip": "đổi 表示更换，trả 表示退回。còn giữ…? 问对方是否还保留某物。",
+    "rows": [
+      [
+        "Chị ơi, em mua cái áo này hôm qua, nhưng mặc hơi chật.",
+        "您好，这件衣服我昨天买的，但是穿着有点紧。"
+      ],
+      [
+        "Em muốn đổi sang cỡ lớn hơn hả?",
+        "你想换大一号吗？"
+      ],
+      [
+        "Dạ đúng rồi. Ở đây còn cỡ L không chị?",
+        "是的。这里还有 L 码吗？"
+      ],
+      [
+        "Còn. Em còn giữ hóa đơn không?",
+        "有。你还留着发票吗？"
+      ],
+      [
+        "Dạ có, đây ạ. Em có thể thử áo trước được không?",
+        "有，在这里。我可以先试穿一下吗？"
+      ]
+    ],
+    "quiz": [
+      [
+        "顾客为什么要换衣服？",
+        [
+          "衣服有点紧",
+          "颜色太深",
+          "衣服有破损"
+        ],
+        0,
+        "hơi chật 表示有点紧。"
+      ]
+    ]
+  },
+  {
+    "id": "weekend",
+    "level": "A2",
+    "title": "商量周末活动",
+    "tip": "thay vì 表示“代替、与其”。mình đi… nha 可用于轻松提议。",
+    "rows": [
+      [
+        "Cuối tuần này mình đi xem phim hay đi dạo?",
+        "这周末我们去看电影还是散步？"
+      ],
+      [
+        "Mình muốn đi dạo. Bữa giờ mình ngồi làm việc nhiều quá.",
+        "我想去散步。这阵子我坐着工作太多了。"
+      ],
+      [
+        "Vậy mình đi công viên thay vì vô trung tâm thương mại nha?",
+        "那我们去公园，不进商场，好吗？"
+      ],
+      [
+        "Ừ. Mình gặp ở cổng công viên lúc bốn giờ chiều nhé.",
+        "嗯。我们下午四点在公园门口见。"
+      ]
+    ],
+    "quiz": [
+      [
+        "两个朋友最终约在哪儿？",
+        [
+          "公园门口",
+          "商场门口",
+          "电影院门口"
+        ],
+        0,
+        "cổng công viên 表示公园门口。"
+      ]
+    ]
+  }
+]
