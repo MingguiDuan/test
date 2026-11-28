@@ -3,3 +3,96 @@
 @media(max-width:850px){.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{flex-wrap:wrap;gap:8px;padding-block:12px}nav{width:100%}.hero-copy{padding:28px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:590px){.bar,main,footer{padding-inline:15px}main{padding-top:19px}.hero{grid-template-columns:1fr}.hero-art{min-height:160px;grid-row:1}.hero-art::after{background:linear-gradient(0deg,#123c31,transparent 55%)}.hero-copy{padding:20px}.grid,.path{grid-template-columns:1fr}.grid.four{gap:9px}.card,.panel{padding:14px}.row{gap:6px}.row .actions{max-width:105px}.row button{padding:4px 7px}}
 [hidden]{display:none!important}.quiz-question+.quiz-question{margin-top:13px}.panel>h2{margin-top:5px}.panel>p:last-child{margin-bottom:0}button:hover:not(:disabled),.button:hover{filter:brightness(.95)}
+/* Liquid Glass 主题 */
+:root {
+  --cream: #f1e8e4;
+  --white: #fffafd;
+  --ink: #24213a;
+  --muted: #504962;
+  --deep: #302550;
+  --green: #5540a4;
+  --light: #eee8ff;
+  --line: rgba(76, 65, 112, .20);
+
+  --radius-control: 12px;
+  --radius-card: 20px;
+  --radius-hero: 28px;
+  --radius-pill: 999px;
+  --glass-shadow: inset 0 1px 0 #fff, 0 10px 24px #46345816;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 10% 2%, #ffe7d4 0%, transparent 46%),
+    radial-gradient(ellipse at 94% 12%, #c8e5eb 0%, transparent 42%),
+    radial-gradient(ellipse at 72% 92%, #d8ccfc 0%, transparent 45%),
+    var(--cream);
+}
+
+.top, .card, .panel {
+  background: linear-gradient(145deg, #ffffffdb, #fffaff98);
+  border-color: rgba(86, 71, 116, .20);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: blur(14px);
+}
+
+.card, .panel { border-radius: var(--radius-card); }
+.card.link:hover {
+  border-color: #9d8bd6;
+  box-shadow: inset 0 1px 0 #fff, 0 14px 28px #56448328;
+}
+
+.hero {
+  color: var(--ink);
+  background: linear-gradient(130deg, #fff5ec, #eee3ff 54%, #d6eef1);
+  border: 1px solid #ffffffde;
+  border-radius: var(--radius-hero);
+  box-shadow: inset 0 1px 0 #fff, 0 16px 40px #55497028;
+}
+
+.hero p { color: var(--muted); }
+.hero .kicker { color: #624d9b; }
+.hero-art::after {
+  background: linear-gradient(90deg, #eee3ff, transparent 40%);
+}
+
+button, .button, nav a, .logo, .glyph {
+  border-radius: var(--radius-control);
+}
+
+button, .button, .hero .secondary {
+  color: var(--deep);
+  background: linear-gradient(160deg, #ffffffef, #f0ebfb);
+  border-color: #5144743c;
+  box-shadow: inset 0 1px 0 #fff, 0 4px 10px #4b3b6b13;
+}
+
+.primary, .hero .primary, .toolbar [aria-pressed="true"] {
+  color: #fff;
+  background: linear-gradient(160deg, #7257d0, #4e329c);
+  border-color: #6048ad;
+  box-shadow: inset 0 1px 0 #ffffff7d, 0 5px 14px #5940a944;
+}
+
+.logo {
+  color: #fff;
+  background: linear-gradient(145deg, #7657cd, #4c369c);
+}
+
+nav a[aria-current], .pill {
+  background: #ebe1ff;
+  color: #402b7d;
+}
+
+.pill { border-radius: var(--radius-pill); }
+
+.glyph { background: linear-gradient(145deg, #f7edff, #e3d6fb); }
+.glyph.gold { background: linear-gradient(145deg, #fff5e8, #fae2ce); }
+.glyph.rose { background: linear-gradient(145deg, #fff2f5, #f2d8e9); }
+.glyph.blue { background: linear-gradient(145deg, #eefbf9, #cfe9ed); }
+
+@media (max-width: 590px) {
+  .hero-art::after {
+    background: linear-gradient(0deg, #eee3ff, transparent 48%);
+  }
+}
