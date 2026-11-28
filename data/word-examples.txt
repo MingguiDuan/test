@@ -1,0 +1,120 @@
+表达|Xin chào, mình là Lan.|你好，我是兰。
+表达|Chào buổi sáng, chị Lan!|早上好，兰姐！
+动词|Em cảm ơn chị đã giúp em.|谢谢您帮我。
+动词|Em xin lỗi vì đến trễ.|我为迟到道歉。
+感叹词|Dạ, em nghe rồi ạ.|好的，我听到了。
+表达|Không có gì, bạn cứ hỏi nhé.|不用谢，有问题尽管问。
+表达|Hẹn gặp lại vào thứ Hai nhé.|周一再见。
+表达|Rất vui được gặp bạn, Nam.|南，很高兴认识你。
+表达|Cho em hỏi, nhà vệ sinh ở đâu ạ?|请问洗手间在哪里？
+表达|Em chưa hiểu câu này.|我还不懂这句话。
+数词|Bé đếm từ một đến năm.|孩子从一数到五。
+数词|Cô đọc từ sáu đến mười.|老师从六读到十。
+疑问短语|Bây giờ là mấy giờ?|现在几点？
+时间短语|Mình gặp nhau lúc ba giờ rưỡi nhé.|我们三点半见吧。
+时间名词|Hôm qua mình đi chợ.|昨天我去市场了。
+时间名词|Ngày mai mình có lớp.|明天我有课。
+时间名词|Buổi chiều, em thường đi bộ.|下午我经常走路。
+数量短语|Cho em nửa ký xoài.|请给我半公斤芒果。
+数量短语|Em mua một chục trứng.|我买十个鸡蛋。
+疑问句|Dạ, hết bao nhiêu tiền vậy chị?|请问一共多少钱？
+名词|Ba mình thích uống trà.|我爸爸喜欢喝茶。
+名词|Má mình đang nấu cơm.|我妈妈正在做饭。
+名词|Cuối tuần mình về thăm ông bà.|周末我回去看望祖父母。
+名词|Anh trai mình làm ở bệnh viện.|我哥哥在医院工作。
+名词|Chị gái mình sống ở Cần Thơ.|我姐姐住在芹苴。
+名词|Em gái mình học lớp tám.|我妹妹上八年级。
+名词|Cuối tuần mình gặp bạn bè.|周末我和朋友们见面。
+名词|Em đi ăn với người nhà.|我和家人去吃饭。
+代词|Mình là sinh viên.|我是学生。
+名词|Chào cô chú, con mới tới.|叔叔阿姨好，我刚到。
+名词|Em gọi một ly cà phê sữa đá.|我点一杯冰牛奶咖啡。
+名词|Ở đây có trà đá không chị?|请问这里有冰茶吗？
+名词|Cho em một ly nước lọc.|请给我一杯白水。
+名词|Sáng nay mình ăn bánh mì.|今天早上我吃越式法棍。
+名词|Quán này bán cơm tấm.|这家店卖碎米饭。
+名词|Ba mình thích ăn hủ tiếu.|我爸爸喜欢吃粿条。
+表达|Cho em ít đá thôi ạ.|请只放少量冰。
+短语|Em uống cà phê không đường.|我喝无糖咖啡。
+动词短语|Dạ, em ăn ở đây.|好的，我在这里吃。
+动词短语|Cho em một phần mang đi.|请给我一份带走。
+名词|Trạm xe buýt ở trước trường.|公交站在学校前面。
+名词|Mình gặp nhau ở ngã tư nhé.|我们在十字路口见吧。
+名词|Nhà mình ở cuối hẻm.|我家在巷子尽头。
+动词短语|Bạn đi thẳng thêm một đoạn.|你再直走一小段。
+动词短语|Tới ngã tư thì quẹo trái.|到十字路口就左转。
+动词短语|Qua cầu rồi quẹo phải.|过桥以后右转。
+方位词|Quán ăn ở đối diện trường.|饭店在学校对面。
+方位短语|Nhà thuốc ở bên cạnh chợ.|药店在市场旁边。
+地点短语|Gần đây có quán cà phê không?|附近有咖啡店吗？
+距离表达|Bến xe cách đây năm phút đi bộ.|车站离这里步行五分钟。
+动词|Mình thức dậy lúc sáu giờ.|我六点醒来。
+动词短语|Bé đánh răng trước khi đi ngủ.|孩子睡前刷牙。
+动词短语|Mình ăn sáng ở nhà.|我在家吃早餐。
+动词短语|Em đi học bằng xe buýt.|我坐公交去上学。
+动词短语|Chị đi làm lúc bảy giờ.|我七点去上班。
+动词短语|Mình nghỉ trưa ở công ty.|我在公司午休。
+动词短语|Hôm nay mình về nhà sớm.|今天我早点回家。
+动词|Em tắm rồi đi ngủ.|我洗了澡就去睡觉。
+动词短语|Buổi tối mình thường đọc sách.|晚上我经常读书。
+动词短语|Mình đi ngủ lúc mười một giờ.|我十一点睡觉。
+名词短语|Em đang tìm phòng cho thuê.|我正在找出租房间。
+名词短语|Phòng của em ở lầu hai.|我的房间在二楼。
+名词|Tháng này tiền điện cao hơn.|这个月电费更高。
+名词|Tiền thuê đã gồm tiền nước.|租金已经包含水费。
+名词|Em cần đóng tiền cọc bao nhiêu?|我需要付多少押金？
+名词|Hai bên ký hợp đồng vào thứ Bảy.|双方周六签合同。
+动词短语|Hai phòng dùng chung một nhà bếp.|两个房间共用一个厨房。
+动词短语|Tiền điện được tính riêng.|电费另算。
+疑问句式|Giá này đã bao gồm tiền nước chưa ạ?|这个价格已经包含水费了吗？
+动词短语|Chiều nay em ghé xem phòng được không?|我今天下午可以顺路来看房吗？
+动词短语|Em đau họng từ tối qua.|我从昨晚开始喉咙痛。
+动词短语|Con mình bị sốt tối qua.|我孩子昨晚发烧了。
+状态短语|Hôm nay mình hơi mệt.|今天我有点累。
+动词短语|Em bị đau đầu từ sáng.|我从早上开始头痛。
+动词短语|Trời lạnh, bé bị sổ mũi.|天气冷，孩子流鼻涕了。
+动词|Cuối tuần mình muốn nghỉ ngơi ở nhà.|周末我想在家休息。
+动词短语|Sáng mai em sẽ đi khám.|明天早上我会去看医生。
+名词|Nhà thuốc ở đầu hẻm.|药店在巷口。
+时间短语|Từ tối qua đến giờ, em chưa ngủ được.|从昨晚到现在，我还没能入睡。
+状态短语|Hôm nay em cảm thấy đỡ hơn rồi.|今天我感觉好些了。
+名词|Cuộc họp bắt đầu lúc chín giờ.|会议九点开始。
+名词|Em kiểm tra lịch làm việc trước nhé.|你先看一下工作日程吧。
+名词|Giờ cao điểm, đường này rất đông.|高峰时段这条路很拥挤。
+状态短语|Hôm nay đường kẹt xe quá.|今天路上太堵了。
+动词短语|Tối nay mình sẽ về trễ.|我今晚会晚回去。
+动词短语|Mình dời lịch sang thứ Sáu được không?|可以改到周五吗？
+副词性短语|Bạn nhớ tới đúng giờ nha.|记得准时来哦。
+动词短语|Lát nữa mình nhắn lại cho bạn.|我一会儿再给你发消息。
+疑问句式|Chiều mai bạn có tiện không?|你明天下午方便吗？
+时间短语|Bữa giờ bạn bận lắm hả?|你最近很忙吗？
+名词短语|Cửa hàng có cỡ lớn hơn không?|店里有更大尺码吗？
+名词|Chị cho em xin hóa đơn ạ.|请给我发票。
+动词短语|Em có thể thử áo ở đâu?|我可以在哪里试衣服？
+状态短语|Cái áo này hơi chật.|这件衣服有点紧。
+动词短语|Bên em sẽ giao hàng vào sáng mai.|我们明早送货。
+名词短语|Chị để chìa khóa ở quầy lễ tân.|您把钥匙放在前台。
+名词短语|Em vừa nhận được một gói hàng.|我刚收到一个包裹。
+动词短语|Bạn nhớ giữ lại hóa đơn.|记得保留发票。
+动词短语|Em muốn đổi sang màu xanh.|我想换成蓝色。
+完成表达|Em đã trả tiền rồi ạ.|我已经付过钱了。
+连词短语|Mình gọi cho bạn trước khi đi.|我走之前给你打电话。
+连词短语|Sau khi tan làm, mình đi chợ.|下班后我去市场。
+因果句式|Vì trời mưa nên mình ở nhà.|因为下雨，所以我待在家。
+让步句式|Tuy phòng nhỏ nhưng rất sáng.|虽然房间小，但很亮。
+条件句式|Nếu trời tạnh mưa thì mình đi bộ.|如果雨停了，我们就走路。
+介词短语|Thay vì đi xe máy, mình đi xe buýt.|我改坐公交车，没骑摩托车。
+建议句式|Hay là mình gặp nhau lúc sáu giờ?|要不我们六点见？
+请求表达|Mình nhờ bạn giúp mình mang cái bàn này nhé.|麻烦你帮我搬一下这张桌子。
+动词短语|Em đã thanh toán rồi, chị khỏi trả thêm.|我已经付款，您不用再付了。
+比较表达|Đi xe buýt mất nhiều thời gian hơn.|坐公交更费时间。
+名词|Tụi mình đi chợ nổi vào sáng Chủ nhật.|我们周日上午去水上市场。
+名词|Bến tàu ở phía bên kia đường.|码头在马路对面。
+名词|Họ đi vỏ lãi qua con rạch nhỏ.|他们坐细长的机动小船穿过小水道。
+名词|Cả nhà ăn sáng trên ghe.|全家在小船上吃早餐。
+名词短语|Chỗ bán vé nằm cạnh cổng.|售票处在大门旁边。
+名词短语|Chuyến tàu này khởi hành lúc bảy giờ.|这班船七点出发。
+名词|Điểm dừng tiếp theo là chợ.|下一站是市场。
+动词短语|Bạn đổi chuyến ở bến trung tâm.|你在中心站换乘。
+动词短语|Hai người dậy sớm để ngắm mặt trời lên.|两人早起看日出。
+动词短语|Mình nên đặt vé trước.|我们应该提前订票。

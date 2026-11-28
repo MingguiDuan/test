@@ -1,0 +1,67 @@
+dialogues|A1|天气和出门|mang 表示随身带，nhớ 用来提醒。
+Trời hôm nay nóng quá!|今天太热了！
+Ừ, bạn nhớ mang theo nước nha.|嗯，记得带水哦。
+Mình có cần mang áo mưa không?|我需要带雨衣吗？
+Có. Chiều nay có thể mưa.|需要。今天下午可能下雨。
+?下午可能发生什么？|下雨|下雪|出太阳|có thể mưa 表示可能下雨。
+
+dialogues|A1|买公交票|cho em… 可以用来买票或点单。
+Cho em một vé đi Bến Thành ạ.|请给我一张去滨城的票。
+Em có thẻ sinh viên không?|你有学生证吗？
+Dạ có, đây ạ.|有，在这里。
+Vậy vé của em là năm ngàn.|那你的票是五千盾。
+?票价是多少？|五千盾|三千盾|十千盾|năm ngàn 表示五千。
+
+dialogues|A1|请人说慢一点|dạ 用于礼貌回应，nói lại 是再说一次。
+Dạ, chị nói chậm một chút được không ạ?|请问您能说慢一点吗？
+Được. Em cần tới phòng số ba.|可以。你需要去三号房间。
+Phòng số ba ở lầu một hả chị?|三号房间在二楼吗？
+Đúng rồi, ngay bên trái cầu thang.|对，就在楼梯左边。
+?房间在楼梯哪边？|左边|右边|正对面|bên trái 表示左边。
+
+dialogues|A2|报告房间故障|bị hư 表示出了故障，từ hôm qua 表示从昨天起。
+Chị ơi, máy lạnh trong phòng em bị hư từ hôm qua.|您好，我房间里的空调从昨天起就坏了。
+Máy có chạy mà không lạnh, hay không chạy luôn?|机器能运行但不制冷，还是完全不运行？
+Dạ, máy vẫn chạy nhưng không lạnh.|机器还在运行，不过不制冷。
+Chị sẽ nhờ người qua coi lúc ba giờ chiều.|我会请人下午三点过来看。
+?什么时候安排人来看？|下午三点|上午三点|明天早上|ba giờ chiều 是下午三点。
+
+dialogues|A2|预约语言交换|thay phiên 表示轮流，mỗi lần 表示每次。
+Bạn muốn tập nói tiếng Việt với mình mỗi tuần không?|你想每周跟我练习说越南语吗？
+Có. Tụi mình thay phiên nói tiếng Việt và tiếng Trung nha.|想。我们轮流说越南语和中文吧。
+Được. Mỗi lần gặp mình nói mỗi thứ tiếng hai mươi phút.|好。每次见面，每种语言各说二十分钟。
+Nếu bận thì nhắn báo trước một ngày nha.|有事的话就提前一天发消息说一声。
+?每次每种语言练多久？|二十分钟|十分钟|四十分钟|mỗi thứ tiếng hai mươi phút 是每种语言二十分钟。
+
+dialogues|A2|打电话找遗失物|để quên 表示忘记拿走，留意描述颜色和地点的顺序。
+A lô, sáng nay em để quên một cái túi ở quán.|喂，我今天早上把一个包落在店里了。
+Túi màu gì và em ngồi ở đâu?|包是什么颜色？你坐在哪里？
+Túi màu xanh, em ngồi cạnh cửa sổ.|绿色的包，我坐在窗边。
+Chị thấy rồi. Em ghé lấy trước tám giờ tối nha.|我找到了。你晚上八点前来取吧。
+?对方什么时候以前来取？|晚上八点|上午八点|下午四点|trước tám giờ tối 意为晚上八点以前。
+
+reading|A1|公交站告示|找出站点和时间。
+Xe buýt số sáu dừng trước chợ Bến Thành. Chuyến đầu chạy lúc sáu giờ sáng.|六路公交停在滨城市场前。首班车早上六点发车。
+Sau tám giờ tối, bạn có thể đi xe số tám ở bên kia đường.|晚上八点以后，可以在马路对面坐八路车。
+?首班车什么时候出发？|早上六点|晚上六点|早上八点|chuyến đầu 指首班车。
+?晚上八点后去哪里坐车？|马路对面|市场里面|车站后面|bên kia đường 是马路对面。
+
+reading|A1|购物清单和留言|区分数量和物品。
+Nam ơi, trên đường về bạn mua giùm mình hai ổ bánh mì và một hộp sữa nha.|南，回来的路上帮我买两条法棍和一盒牛奶吧。
+Nhà còn trứng, nên hôm nay mình không cần mua thêm trứng.|家里还有鸡蛋，今天不用再买鸡蛋。
+?要买几条法棍？|两条|一条|三条|ổ 可用于数整条越式法棍。
+?哪样不用买？|鸡蛋|牛奶|法棍|không cần mua thêm là 不用再买。
+
+reading|A2|公交临时绕行|找出变更原因、有效时间和替代站点。
+Từ thứ Hai đến hết thứ Tư, xe buýt số tám không dừng trước thư viện vì đường đang sửa.|从周一到周三，八路公交因道路维修不在图书馆前停靠。
+Trong thời gian này, hành khách có thể lên xe ở trạm trước công viên, cách thư viện khoảng ba phút đi bộ.|这段时间，乘客可在公园前上车，该站离图书馆约三分钟步行路程。
+Nếu trời mưa lớn, công việc có thể kéo dài thêm một ngày. Nhà xe sẽ thông báo trên trang web.|如果下大雨，施工可能再延长一天。公交公司会在网站上通知。
+?为什么改站？|道路维修|图书馆放假|车站太小|đường đang sửa 表示道路正在维修。
+?替代站在哪里？|公园前|市场后|学校门口|trạm trước công viên 是公园前的车站。
+
+reading|A2|新室友的第一周|找出人物改变习惯的原因。
+Tuần đầu ở chung, Hà thường nấu ăn muộn vì đi làm về trễ. Bạn cùng phòng của Hà phải dậy sớm nên muốn giữ yên lặng sau mười giờ tối.|合住的第一周，河下班回来晚，经常很晚做饭。她的室友要早起，希望晚上十点以后保持安静。
+Hai người nói chuyện vào cuối tuần. Hà đề nghị nấu sẵn đồ ăn vào Chủ nhật, còn bạn cùng phòng sẽ dành một ngăn tủ lạnh cho Hà.|两人周末聊了聊。河提议周日提前做好饭菜，室友则留一层冰箱给她。
+Từ đó Hà chỉ cần hâm lại đồ ăn khi về nhà. Cả hai thấy việc ở chung dễ chịu hơn.|从那以后，河回家只需要加热饭菜。两人都觉得合住更舒服了。
+?室友为什么希望晚上安静？|要早起|上夜班|在家上课|phải dậy sớm 表示得早起。
+?两人讨论后，河准备怎么做？|周日提前做饭|每天叫外卖|搬到别处|nấu sẵn đồ ăn 是提前做好饭菜。

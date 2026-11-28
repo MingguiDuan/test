@@ -334,5 +334,165 @@
         "hôm sau mang đi làm 表示第二天带去上班。"
       ]
     ]
+  },
+  {
+    "id": "extra-reading-6",
+    "level": "A1",
+    "title": "公交站告示",
+    "tip": "找出站点和时间。",
+    "rows": [
+      [
+        "Xe buýt số sáu dừng trước chợ Bến Thành. Chuyến đầu chạy lúc sáu giờ sáng.",
+        "六路公交停在滨城市场前。首班车早上六点发车。"
+      ],
+      [
+        "Sau tám giờ tối, bạn có thể đi xe số tám ở bên kia đường.",
+        "晚上八点以后，可以在马路对面坐八路车。"
+      ]
+    ],
+    "quiz": [
+      [
+        "首班车什么时候出发？",
+        [
+          "早上六点",
+          "晚上六点",
+          "早上八点"
+        ],
+        0,
+        "chuyến đầu 指首班车。"
+      ],
+      [
+        "晚上八点后去哪里坐车？",
+        [
+          "马路对面",
+          "市场里面",
+          "车站后面"
+        ],
+        0,
+        "bên kia đường 是马路对面。"
+      ]
+    ]
+  },
+  {
+    "id": "extra-reading-7",
+    "level": "A1",
+    "title": "购物清单和留言",
+    "tip": "区分数量和物品。",
+    "rows": [
+      [
+        "Nam ơi, trên đường về bạn mua giùm mình hai ổ bánh mì và một hộp sữa nha.",
+        "南，回来的路上帮我买两条法棍和一盒牛奶吧。"
+      ],
+      [
+        "Nhà còn trứng, nên hôm nay mình không cần mua thêm trứng.",
+        "家里还有鸡蛋，今天不用再买鸡蛋。"
+      ]
+    ],
+    "quiz": [
+      [
+        "要买几条法棍？",
+        [
+          "两条",
+          "一条",
+          "三条"
+        ],
+        0,
+        "ổ 可用于数整条越式法棍。"
+      ],
+      [
+        "哪样不用买？",
+        [
+          "鸡蛋",
+          "牛奶",
+          "法棍"
+        ],
+        0,
+        "không cần mua thêm là 不用再买。"
+      ]
+    ]
+  },
+  {
+    "id": "extra-reading-8",
+    "level": "A2",
+    "title": "公交临时绕行",
+    "tip": "找出变更原因、有效时间和替代站点。",
+    "rows": [
+      [
+        "Từ thứ Hai đến hết thứ Tư, xe buýt số tám không dừng trước thư viện vì đường đang sửa.",
+        "从周一到周三，八路公交因道路维修不在图书馆前停靠。"
+      ],
+      [
+        "Trong thời gian này, hành khách có thể lên xe ở trạm trước công viên, cách thư viện khoảng ba phút đi bộ.",
+        "这段时间，乘客可在公园前上车，该站离图书馆约三分钟步行路程。"
+      ],
+      [
+        "Nếu trời mưa lớn, công việc có thể kéo dài thêm một ngày. Nhà xe sẽ thông báo trên trang web.",
+        "如果下大雨，施工可能再延长一天。公交公司会在网站上通知。"
+      ]
+    ],
+    "quiz": [
+      [
+        "为什么改站？",
+        [
+          "道路维修",
+          "图书馆放假",
+          "车站太小"
+        ],
+        0,
+        "đường đang sửa 表示道路正在维修。"
+      ],
+      [
+        "替代站在哪里？",
+        [
+          "公园前",
+          "市场后",
+          "学校门口"
+        ],
+        0,
+        "trạm trước công viên 是公园前的车站。"
+      ]
+    ]
+  },
+  {
+    "id": "extra-reading-9",
+    "level": "A2",
+    "title": "新室友的第一周",
+    "tip": "找出人物改变习惯的原因。",
+    "rows": [
+      [
+        "Tuần đầu ở chung, Hà thường nấu ăn muộn vì đi làm về trễ. Bạn cùng phòng của Hà phải dậy sớm nên muốn giữ yên lặng sau mười giờ tối.",
+        "合住的第一周，河下班回来晚，经常很晚做饭。她的室友要早起，希望晚上十点以后保持安静。"
+      ],
+      [
+        "Hai người nói chuyện vào cuối tuần. Hà đề nghị nấu sẵn đồ ăn vào Chủ nhật, còn bạn cùng phòng sẽ dành một ngăn tủ lạnh cho Hà.",
+        "两人周末聊了聊。河提议周日提前做好饭菜，室友则留一层冰箱给她。"
+      ],
+      [
+        "Từ đó Hà chỉ cần hâm lại đồ ăn khi về nhà. Cả hai thấy việc ở chung dễ chịu hơn.",
+        "从那以后，河回家只需要加热饭菜。两人都觉得合住更舒服了。"
+      ]
+    ],
+    "quiz": [
+      [
+        "室友为什么希望晚上安静？",
+        [
+          "要早起",
+          "上夜班",
+          "在家上课"
+        ],
+        0,
+        "phải dậy sớm 表示得早起。"
+      ],
+      [
+        "两人讨论后，河准备怎么做？",
+        [
+          "周日提前做饭",
+          "每天叫外卖",
+          "搬到别处"
+        ],
+        0,
+        "nấu sẵn đồ ăn 是提前做好饭菜。"
+      ]
+    ]
   }
 ]

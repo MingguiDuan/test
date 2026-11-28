@@ -1,0 +1,20 @@
+A1|自我介绍|用 là 连接身份，形容状态通常直接放在主语后。|Mình là sinh viên.|我是学生。|Mình khỏe.|我身体很好。|录一段 20 秒的介绍，说明名字、来自哪里和在哪里学习。
+A1|礼貌称呼|先练同辈的 mình／bạn，再练对年长者用 em 自称并用 anh／chị 称呼。|Bạn tên gì?|你叫什么名字？|Dạ, em tên là Mai ạ.|您好，我叫梅。|分别向同龄同学和年长店员打招呼。
+A1|动词与否定|không 放在动词前表示否定；có…không? 用于是非问句。|Mình không uống cà phê.|我不喝咖啡。|Bạn có uống trà không?|你喝茶吗？|用肯定、否定和疑问形式各说一句。
+A1|地点与存在|用 ở 表示位置，用 có 描述某处有什么。|Nhà thuốc ở đâu?|药店在哪里？|Gần đây có một nhà thuốc.|这附近有一家药店。|介绍学校附近的三个地点。
+A1|数字与量词|数量通常放在量词前。日常口语常见 một ly、một cái、một ký。|Cho em hai ly trà đá.|请给我两杯冰茶。|Em mua một ký cam.|我买一公斤橙子。|口头完成两种饮料和一种水果的订单。
+A1|时间与频率|用 lúc 引出具体时间，thường 表示经常，mỗi 表示每。|Mỗi sáng mình dậy lúc sáu giờ.|我每天早上六点起床。|Mình thường đi làm bằng xe buýt.|我经常坐公交上班。|写出自己的三项日常活动和时间。
+A1|正在做什么|đang 放在动词前描述正在进行的事情。|Mình đang ăn cơm.|我正在吃饭。|Em đang đợi xe buýt.|我正在等公交车。|描述你和身边的人此刻在做什么。
+A1|指示与所有|này／đó 放在所指名词后，của 表示所属。|Cái bàn này là của mình.|这张桌子是我的。|Cái áo đó giá bao nhiêu?|那件衣服多少钱？|用 này、đó 和 của 描述三件物品。
+A1|路线与先后|用 tới 表示到达，用 rồi 连接前后两步动作。|Đi thẳng tới ngã tư.|直走到十字路口。|Qua cầu rồi quẹo phải.|过桥后右转。|给出一条至少有三个步骤的路线。
+A1|会不会、想不想|muốn、có thể 放在动词前。可以用 được không? 提出请求。|Mình muốn ăn cơm tấm.|我想吃碎米饭。|Em ngồi ở đây được không ạ?|我可以坐这里吗？|说出两个愿望和一个礼貌请求。
+A2|经历与完成|用 đã…chưa? 问是否做过，用 rồi 或 chưa 回应。|Bạn đã ăn sáng chưa?|你吃过早饭了吗？|Mình chưa ăn, nhưng đã uống cà phê rồi.|我还没吃，不过已经喝过咖啡了。|采访同伴昨天做了哪些事。
+A2|计划与条件|dự định 表示计划，nếu…thì… 表示条件及结果。|Cuối tuần mình dự định đi Cần Thơ.|我计划周末去芹苴。|Nếu trời mưa thì mình ở nhà.|如果下雨我就待在家。|说出一个周末计划和一项备选方案。
+A2|原因与结果|vì…nên… 可把原因和结果连成一句。|Vì đường kẹt xe nên mình đến trễ.|因为堵车，所以我来晚了。|Vì phòng xa trường nên em đi xe buýt.|因为房间离学校远，所以我坐公交。|用因为和所以解释两件日常决定。
+A2|比较与选择|hơn 放在比较属性后。用 hay 引出选择问题。|Phòng này sáng hơn phòng kia.|这间房比那间亮。|Bạn muốn đi xe buýt hay đi bộ?|你想坐公交还是走路？|比较两间房的价格、距离和设施。
+A2|让步与转折|tuy…nhưng… 表示让步关系。仅需转折时可用 nhưng。|Tuy phòng nhỏ nhưng rất sáng.|虽然房间小，但很亮。|Đường xa, nhưng xe buýt rất tiện.|路远，不过公交很方便。|描述一个地方的一项缺点和一项优点。
+A2|时间顺序与持续|trước khi／sau khi 标记前后；từ…đến giờ 表示从某时到现在。|Sau khi tan làm, mình ghé chợ.|下班后我顺路去了市场。|Em đau họng từ sáng đến giờ.|我从早上到现在一直喉咙痛。|复述昨天的三项活动，再描述一个持续状态。
+A2|请人帮忙|用 nhờ…giúp／giùm… 提出请求，并补充原因或时间。|Chị nhận giùm em gói hàng được không?|您能帮我收一下包裹吗？|Em nhờ chị giữ gói hàng tới chiều.|麻烦您帮我把包裹留到下午。|给邻居写三句话，请对方代收包裹。
+A2|建议、拒绝和改约|hay là… 提议；mình bận… 用来说明拒绝的理由。|Hay là mình dời qua thứ Sáu?|要不改到周五？|Thứ Sáu mình bận, thứ Bảy được không?|周五我有事，周六行吗？|跟同伴协商新的时间和地点。
+A2|描述问题与方案|hơi 修饰程度；dùng được／không dùng được 描述能否使用。|Cái áo này hơi chật.|这件衣服有点紧。|Em muốn đổi sang cỡ lớn hơn.|我想换大一号。|模拟退换货，解释问题、购买时间和期望的处理方案。
+A2|短消息与复述|先写目的，再说明时间、条件和后续动作。|Chiều nay mình về trễ vì có cuộc họp.|今天下午我回来晚，因为要开会。|Nếu bạn đến trước, nhắn cho mình nhé.|如果你先到了，就给我发消息。|写一条简短消息改约，再不看稿复述内容。

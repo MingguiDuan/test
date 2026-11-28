@@ -458,5 +458,221 @@
         "cổng công viên 表示公园门口。"
       ]
     ]
+  },
+  {
+    "id": "extra-dialogues-0",
+    "level": "A1",
+    "title": "天气和出门",
+    "tip": "mang 表示随身带，nhớ 用来提醒。",
+    "rows": [
+      [
+        "Trời hôm nay nóng quá!",
+        "今天太热了！"
+      ],
+      [
+        "Ừ, bạn nhớ mang theo nước nha.",
+        "嗯，记得带水哦。"
+      ],
+      [
+        "Mình có cần mang áo mưa không?",
+        "我需要带雨衣吗？"
+      ],
+      [
+        "Có. Chiều nay có thể mưa.",
+        "需要。今天下午可能下雨。"
+      ]
+    ],
+    "quiz": [
+      [
+        "下午可能发生什么？",
+        [
+          "下雨",
+          "下雪",
+          "出太阳"
+        ],
+        0,
+        "có thể mưa 表示可能下雨。"
+      ]
+    ]
+  },
+  {
+    "id": "extra-dialogues-1",
+    "level": "A1",
+    "title": "买公交票",
+    "tip": "cho em… 可以用来买票或点单。",
+    "rows": [
+      [
+        "Cho em một vé đi Bến Thành ạ.",
+        "请给我一张去滨城的票。"
+      ],
+      [
+        "Em có thẻ sinh viên không?",
+        "你有学生证吗？"
+      ],
+      [
+        "Dạ có, đây ạ.",
+        "有，在这里。"
+      ],
+      [
+        "Vậy vé của em là năm ngàn.",
+        "那你的票是五千盾。"
+      ]
+    ],
+    "quiz": [
+      [
+        "票价是多少？",
+        [
+          "五千盾",
+          "三千盾",
+          "十千盾"
+        ],
+        0,
+        "năm ngàn 表示五千。"
+      ]
+    ]
+  },
+  {
+    "id": "extra-dialogues-2",
+    "level": "A1",
+    "title": "请人说慢一点",
+    "tip": "dạ 用于礼貌回应，nói lại 是再说一次。",
+    "rows": [
+      [
+        "Dạ, chị nói chậm một chút được không ạ?",
+        "请问您能说慢一点吗？"
+      ],
+      [
+        "Được. Em cần tới phòng số ba.",
+        "可以。你需要去三号房间。"
+      ],
+      [
+        "Phòng số ba ở lầu một hả chị?",
+        "三号房间在二楼吗？"
+      ],
+      [
+        "Đúng rồi, ngay bên trái cầu thang.",
+        "对，就在楼梯左边。"
+      ]
+    ],
+    "quiz": [
+      [
+        "房间在楼梯哪边？",
+        [
+          "左边",
+          "右边",
+          "正对面"
+        ],
+        0,
+        "bên trái 表示左边。"
+      ]
+    ]
+  },
+  {
+    "id": "extra-dialogues-3",
+    "level": "A2",
+    "title": "报告房间故障",
+    "tip": "bị hư 表示出了故障，từ hôm qua 表示从昨天起。",
+    "rows": [
+      [
+        "Chị ơi, máy lạnh trong phòng em bị hư từ hôm qua.",
+        "您好，我房间里的空调从昨天起就坏了。"
+      ],
+      [
+        "Máy có chạy mà không lạnh, hay không chạy luôn?",
+        "机器能运行但不制冷，还是完全不运行？"
+      ],
+      [
+        "Dạ, máy vẫn chạy nhưng không lạnh.",
+        "机器还在运行，不过不制冷。"
+      ],
+      [
+        "Chị sẽ nhờ người qua coi lúc ba giờ chiều.",
+        "我会请人下午三点过来看。"
+      ]
+    ],
+    "quiz": [
+      [
+        "什么时候安排人来看？",
+        [
+          "下午三点",
+          "上午三点",
+          "明天早上"
+        ],
+        0,
+        "ba giờ chiều 是下午三点。"
+      ]
+    ]
+  },
+  {
+    "id": "extra-dialogues-4",
+    "level": "A2",
+    "title": "预约语言交换",
+    "tip": "thay phiên 表示轮流，mỗi lần 表示每次。",
+    "rows": [
+      [
+        "Bạn muốn tập nói tiếng Việt với mình mỗi tuần không?",
+        "你想每周跟我练习说越南语吗？"
+      ],
+      [
+        "Có. Tụi mình thay phiên nói tiếng Việt và tiếng Trung nha.",
+        "想。我们轮流说越南语和中文吧。"
+      ],
+      [
+        "Được. Mỗi lần gặp mình nói mỗi thứ tiếng hai mươi phút.",
+        "好。每次见面，每种语言各说二十分钟。"
+      ],
+      [
+        "Nếu bận thì nhắn báo trước một ngày nha.",
+        "有事的话就提前一天发消息说一声。"
+      ]
+    ],
+    "quiz": [
+      [
+        "每次每种语言练多久？",
+        [
+          "二十分钟",
+          "十分钟",
+          "四十分钟"
+        ],
+        0,
+        "mỗi thứ tiếng hai mươi phút 是每种语言二十分钟。"
+      ]
+    ]
+  },
+  {
+    "id": "extra-dialogues-5",
+    "level": "A2",
+    "title": "打电话找遗失物",
+    "tip": "để quên 表示忘记拿走，留意描述颜色和地点的顺序。",
+    "rows": [
+      [
+        "A lô, sáng nay em để quên một cái túi ở quán.",
+        "喂，我今天早上把一个包落在店里了。"
+      ],
+      [
+        "Túi màu gì và em ngồi ở đâu?",
+        "包是什么颜色？你坐在哪里？"
+      ],
+      [
+        "Túi màu xanh, em ngồi cạnh cửa sổ.",
+        "绿色的包，我坐在窗边。"
+      ],
+      [
+        "Chị thấy rồi. Em ghé lấy trước tám giờ tối nha.",
+        "我找到了。你晚上八点前来取吧。"
+      ]
+    ],
+    "quiz": [
+      [
+        "对方什么时候以前来取？",
+        [
+          "晚上八点",
+          "上午八点",
+          "下午四点"
+        ],
+        0,
+        "trước tám giờ tối 意为晚上八点以前。"
+      ]
+    ]
   }
 ]

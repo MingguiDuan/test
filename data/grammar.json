@@ -1,0 +1,342 @@
+[
+  {
+    "id": "grammar-0",
+    "level": "A1",
+    "title": "自我介绍",
+    "tip": "用 là 连接身份，形容状态通常直接放在主语后。",
+    "rows": [
+      [
+        "Mình là sinh viên.",
+        "我是学生。"
+      ],
+      [
+        "Mình khỏe.",
+        "我身体很好。"
+      ]
+    ],
+    "task": "录一段 20 秒的介绍，说明名字、来自哪里和在哪里学习。"
+  },
+  {
+    "id": "grammar-1",
+    "level": "A1",
+    "title": "礼貌称呼",
+    "tip": "先练同辈的 mình／bạn，再练对年长者用 em 自称并用 anh／chị 称呼。",
+    "rows": [
+      [
+        "Bạn tên gì?",
+        "你叫什么名字？"
+      ],
+      [
+        "Dạ, em tên là Mai ạ.",
+        "您好，我叫梅。"
+      ]
+    ],
+    "task": "分别向同龄同学和年长店员打招呼。"
+  },
+  {
+    "id": "grammar-2",
+    "level": "A1",
+    "title": "动词与否定",
+    "tip": "không 放在动词前表示否定；có…không? 用于是非问句。",
+    "rows": [
+      [
+        "Mình không uống cà phê.",
+        "我不喝咖啡。"
+      ],
+      [
+        "Bạn có uống trà không?",
+        "你喝茶吗？"
+      ]
+    ],
+    "task": "用肯定、否定和疑问形式各说一句。"
+  },
+  {
+    "id": "grammar-3",
+    "level": "A1",
+    "title": "地点与存在",
+    "tip": "用 ở 表示位置，用 có 描述某处有什么。",
+    "rows": [
+      [
+        "Nhà thuốc ở đâu?",
+        "药店在哪里？"
+      ],
+      [
+        "Gần đây có một nhà thuốc.",
+        "这附近有一家药店。"
+      ]
+    ],
+    "task": "介绍学校附近的三个地点。"
+  },
+  {
+    "id": "grammar-4",
+    "level": "A1",
+    "title": "数字与量词",
+    "tip": "数量通常放在量词前。日常口语常见 một ly、một cái、một ký。",
+    "rows": [
+      [
+        "Cho em hai ly trà đá.",
+        "请给我两杯冰茶。"
+      ],
+      [
+        "Em mua một ký cam.",
+        "我买一公斤橙子。"
+      ]
+    ],
+    "task": "口头完成两种饮料和一种水果的订单。"
+  },
+  {
+    "id": "grammar-5",
+    "level": "A1",
+    "title": "时间与频率",
+    "tip": "用 lúc 引出具体时间，thường 表示经常，mỗi 表示每。",
+    "rows": [
+      [
+        "Mỗi sáng mình dậy lúc sáu giờ.",
+        "我每天早上六点起床。"
+      ],
+      [
+        "Mình thường đi làm bằng xe buýt.",
+        "我经常坐公交上班。"
+      ]
+    ],
+    "task": "写出自己的三项日常活动和时间。"
+  },
+  {
+    "id": "grammar-6",
+    "level": "A1",
+    "title": "正在做什么",
+    "tip": "đang 放在动词前描述正在进行的事情。",
+    "rows": [
+      [
+        "Mình đang ăn cơm.",
+        "我正在吃饭。"
+      ],
+      [
+        "Em đang đợi xe buýt.",
+        "我正在等公交车。"
+      ]
+    ],
+    "task": "描述你和身边的人此刻在做什么。"
+  },
+  {
+    "id": "grammar-7",
+    "level": "A1",
+    "title": "指示与所有",
+    "tip": "này／đó 放在所指名词后，của 表示所属。",
+    "rows": [
+      [
+        "Cái bàn này là của mình.",
+        "这张桌子是我的。"
+      ],
+      [
+        "Cái áo đó giá bao nhiêu?",
+        "那件衣服多少钱？"
+      ]
+    ],
+    "task": "用 này、đó 和 của 描述三件物品。"
+  },
+  {
+    "id": "grammar-8",
+    "level": "A1",
+    "title": "路线与先后",
+    "tip": "用 tới 表示到达，用 rồi 连接前后两步动作。",
+    "rows": [
+      [
+        "Đi thẳng tới ngã tư.",
+        "直走到十字路口。"
+      ],
+      [
+        "Qua cầu rồi quẹo phải.",
+        "过桥后右转。"
+      ]
+    ],
+    "task": "给出一条至少有三个步骤的路线。"
+  },
+  {
+    "id": "grammar-9",
+    "level": "A1",
+    "title": "会不会、想不想",
+    "tip": "muốn、có thể 放在动词前。可以用 được không? 提出请求。",
+    "rows": [
+      [
+        "Mình muốn ăn cơm tấm.",
+        "我想吃碎米饭。"
+      ],
+      [
+        "Em ngồi ở đây được không ạ?",
+        "我可以坐这里吗？"
+      ]
+    ],
+    "task": "说出两个愿望和一个礼貌请求。"
+  },
+  {
+    "id": "grammar-10",
+    "level": "A2",
+    "title": "经历与完成",
+    "tip": "用 đã…chưa? 问是否做过，用 rồi 或 chưa 回应。",
+    "rows": [
+      [
+        "Bạn đã ăn sáng chưa?",
+        "你吃过早饭了吗？"
+      ],
+      [
+        "Mình chưa ăn, nhưng đã uống cà phê rồi.",
+        "我还没吃，不过已经喝过咖啡了。"
+      ]
+    ],
+    "task": "采访同伴昨天做了哪些事。"
+  },
+  {
+    "id": "grammar-11",
+    "level": "A2",
+    "title": "计划与条件",
+    "tip": "dự định 表示计划，nếu…thì… 表示条件及结果。",
+    "rows": [
+      [
+        "Cuối tuần mình dự định đi Cần Thơ.",
+        "我计划周末去芹苴。"
+      ],
+      [
+        "Nếu trời mưa thì mình ở nhà.",
+        "如果下雨我就待在家。"
+      ]
+    ],
+    "task": "说出一个周末计划和一项备选方案。"
+  },
+  {
+    "id": "grammar-12",
+    "level": "A2",
+    "title": "原因与结果",
+    "tip": "vì…nên… 可把原因和结果连成一句。",
+    "rows": [
+      [
+        "Vì đường kẹt xe nên mình đến trễ.",
+        "因为堵车，所以我来晚了。"
+      ],
+      [
+        "Vì phòng xa trường nên em đi xe buýt.",
+        "因为房间离学校远，所以我坐公交。"
+      ]
+    ],
+    "task": "用因为和所以解释两件日常决定。"
+  },
+  {
+    "id": "grammar-13",
+    "level": "A2",
+    "title": "比较与选择",
+    "tip": "hơn 放在比较属性后。用 hay 引出选择问题。",
+    "rows": [
+      [
+        "Phòng này sáng hơn phòng kia.",
+        "这间房比那间亮。"
+      ],
+      [
+        "Bạn muốn đi xe buýt hay đi bộ?",
+        "你想坐公交还是走路？"
+      ]
+    ],
+    "task": "比较两间房的价格、距离和设施。"
+  },
+  {
+    "id": "grammar-14",
+    "level": "A2",
+    "title": "让步与转折",
+    "tip": "tuy…nhưng… 表示让步关系。仅需转折时可用 nhưng。",
+    "rows": [
+      [
+        "Tuy phòng nhỏ nhưng rất sáng.",
+        "虽然房间小，但很亮。"
+      ],
+      [
+        "Đường xa, nhưng xe buýt rất tiện.",
+        "路远，不过公交很方便。"
+      ]
+    ],
+    "task": "描述一个地方的一项缺点和一项优点。"
+  },
+  {
+    "id": "grammar-15",
+    "level": "A2",
+    "title": "时间顺序与持续",
+    "tip": "trước khi／sau khi 标记前后；từ…đến giờ 表示从某时到现在。",
+    "rows": [
+      [
+        "Sau khi tan làm, mình ghé chợ.",
+        "下班后我顺路去了市场。"
+      ],
+      [
+        "Em đau họng từ sáng đến giờ.",
+        "我从早上到现在一直喉咙痛。"
+      ]
+    ],
+    "task": "复述昨天的三项活动，再描述一个持续状态。"
+  },
+  {
+    "id": "grammar-16",
+    "level": "A2",
+    "title": "请人帮忙",
+    "tip": "用 nhờ…giúp／giùm… 提出请求，并补充原因或时间。",
+    "rows": [
+      [
+        "Chị nhận giùm em gói hàng được không?",
+        "您能帮我收一下包裹吗？"
+      ],
+      [
+        "Em nhờ chị giữ gói hàng tới chiều.",
+        "麻烦您帮我把包裹留到下午。"
+      ]
+    ],
+    "task": "给邻居写三句话，请对方代收包裹。"
+  },
+  {
+    "id": "grammar-17",
+    "level": "A2",
+    "title": "建议、拒绝和改约",
+    "tip": "hay là… 提议；mình bận… 用来说明拒绝的理由。",
+    "rows": [
+      [
+        "Hay là mình dời qua thứ Sáu?",
+        "要不改到周五？"
+      ],
+      [
+        "Thứ Sáu mình bận, thứ Bảy được không?",
+        "周五我有事，周六行吗？"
+      ]
+    ],
+    "task": "跟同伴协商新的时间和地点。"
+  },
+  {
+    "id": "grammar-18",
+    "level": "A2",
+    "title": "描述问题与方案",
+    "tip": "hơi 修饰程度；dùng được／không dùng được 描述能否使用。",
+    "rows": [
+      [
+        "Cái áo này hơi chật.",
+        "这件衣服有点紧。"
+      ],
+      [
+        "Em muốn đổi sang cỡ lớn hơn.",
+        "我想换大一号。"
+      ]
+    ],
+    "task": "模拟退换货，解释问题、购买时间和期望的处理方案。"
+  },
+  {
+    "id": "grammar-19",
+    "level": "A2",
+    "title": "短消息与复述",
+    "tip": "先写目的，再说明时间、条件和后续动作。",
+    "rows": [
+      [
+        "Chiều nay mình về trễ vì có cuộc họp.",
+        "今天下午我回来晚，因为要开会。"
+      ],
+      [
+        "Nếu bạn đến trước, nhắn cho mình nhé.",
+        "如果你先到了，就给我发消息。"
+      ]
+    ],
+    "task": "写一条简短消息改约，再不看稿复述内容。"
+  }
+]

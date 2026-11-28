@@ -1,0 +1,42 @@
+A1|基础数字|một|数词|一|Cho em một ly trà.|请给我一杯茶。
+A1|基础数字|hai|数词|二|Mình có hai cái ghế.|我有两把椅子。
+A1|基础数字|ba|数词|三|Nhóm mình có ba người.|我们小组有三个人。
+A1|基础数字|bốn|数词|四|Mình gặp nhau lúc bốn giờ nhé.|我们四点见吧。
+A1|基础数字|năm|数词|五|Đi bộ chừng năm phút.|走路大概五分钟。
+A1|基础数字|sáu|数词|六|Em thức dậy lúc sáu giờ.|我六点起床。
+A1|基础数字|bảy|数词|七|Xe chạy lúc bảy giờ.|车七点出发。
+A1|基础数字|tám|数词|八|Lớp bắt đầu lúc tám giờ.|课八点开始。
+A1|基础数字|chín|数词|九|Cuộc họp bắt đầu lúc chín giờ.|会议九点开始。
+A1|基础数字|mười|数词|十|Em mua mười quả cam.|我买十个橙子。
+A1|常用动词|nghe|动词|听|Mình nghe nhạc mỗi tối.|我每晚听音乐。
+A1|常用动词|nói|动词|说|Bạn nói chậm được không?|你能说慢一点吗？
+A1|常用动词|đọc|动词|读|Em đọc sách ở nhà.|我在家读书。
+A1|常用动词|viết|动词|写|Bạn viết tên ở đây nhé.|请把名字写在这里。
+A1|常用动词|mua|动词|买|Mình mua bánh mì ở đầu hẻm.|我在巷口买法棍。
+A1|常用动词|bán|动词|卖|Quán này bán trà đá.|这家小店卖冰茶。
+A1|常用动词|thích|动词|喜欢|Em thích uống cà phê sữa đá.|我喜欢喝冰牛奶咖啡。
+A1|常用动词|muốn|动词|想要|Mình muốn học tiếng Việt.|我想学越南语。
+A1|描述与状态|nhỏ|形容词|小|Phòng mình nhỏ nhưng sáng.|我的房间小，但很明亮。
+A1|描述与状态|lớn|形容词|大|Cái túi này lớn quá.|这个袋子太大了。
+A1|描述与状态|nóng|形容词|热|Hôm nay trời nóng.|今天很热。
+A1|描述与状态|lạnh|形容词|冷|Sáng nay trời hơi lạnh.|今天早上有点冷。
+A1|描述与状态|rảnh|形容词|有空|Chiều nay bạn rảnh không?|你今天下午有空吗？
+A1|描述与状态|bận|形容词|忙|Tối nay mình bận.|今晚我有事。
+A2|消息与安排|xác nhận|动词|确认|Em nhắn để xác nhận giờ hẹn.|我发消息来确认约见时间。
+A2|消息与安排|hủy|动词|取消|Mình phải hủy cuộc hẹn chiều nay.|我必须取消今天下午的约见。
+A2|消息与安排|thay đổi|动词|更改|Xe thay đổi giờ khởi hành.|车更改了发车时间。
+A2|消息与安排|thông báo|名词／动词|通知；告知|Bạn đã đọc thông báo mới chưa?|你看过新通知了吗？
+A2|消息与安排|báo trước|动词短语|提前告知|Nếu đến trễ, bạn báo trước cho mình nha.|如果晚到，请提前告诉我。
+A2|消息与安排|để lại lời nhắn|动词短语|留言|Em để lại lời nhắn ở quầy lễ tân.|我在前台留了言。
+A2|城市生活|tiện đường|短语|顺路|Nếu tiện đường, bạn ghé lấy đồ giúp mình nha.|如果顺路，麻烦你帮我取一下东西。
+A2|城市生活|kẹt đường|状态短语|路堵|Tụi mình đang kẹt đường nên sẽ tới trễ.|我们路上堵车，会晚到。
+A2|城市生活|tạm đóng cửa|动词短语|暂时关闭|Thư viện tạm đóng cửa để sửa chữa.|图书馆暂时关闭进行维修。
+A2|城市生活|quầy thông tin|名词短语|问讯处|Bạn hỏi đường ở quầy thông tin nhé.|请到问讯处问路。
+A2|城市生活|đi vòng|动词短语|绕行|Đường đang sửa nên mình phải đi vòng.|这条路正在维修，所以我们得绕一下。
+A2|城市生活|lối vào|名词|入口|Lối vào ở phía sau tòa nhà.|入口在楼的后面。
+A2|学习与叙事|ban đầu|副词性短语|起初|Ban đầu mình chưa hiểu cách dùng từ này.|起初我不懂这个词怎么用。
+A2|学习与叙事|cuối cùng|副词性短语|最后|Cuối cùng tụi mình tìm được đường về.|最后我们找到了回去的路。
+A2|学习与叙事|trong lúc|连词短语|在……的时候|Trong lúc chờ xe, mình đọc tin nhắn.|等车时，我看了消息。
+A2|学习与叙事|vẫn|副词|仍然|Trời mưa nhưng xe vẫn chạy.|虽然下雨了，但车还是照常运行。
+A2|学习与叙事|suýt|副词|差点儿|Sáng nay mình suýt trễ học.|今天早上我差点上课迟到。
+A2|学习与叙事|quen với|动词短语|习惯于|Mình đã quen với việc đi xe buýt.|我已经习惯坐公交车了。

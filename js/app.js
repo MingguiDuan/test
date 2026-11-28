@@ -8,13 +8,15 @@ const routes = {
   dialogues: ['日常会话', '逐句跟读，完成情境理解题，再试着替换人物、时间或地点。'],
   words: ['词汇与短语', '按主题学词，搜索越南语或中文，把想复习的表达加入词卡。'],
   reading: ['越南语阅读', '先读越南语原文并答题，再展开中文译文核对。'],
+  grammar: ['句型与表达', '从 A1 基础句式练到 A2 的比较、条件、改约和短消息。'],
   practice: ['复习词卡', '先回忆意思，再翻开词卡核对。']
 };
 const modules = [
   ['sounds', 'á', '', '字母 · 声调 · 语调'],
   ['dialogues', '↔', 'gold', '点单、问路、租房等日常场景'],
   ['words', 'Aa', 'rose', '主题词汇与常用短语'],
-  ['reading', '¶', 'blue', '从简短公告读到生活故事']
+  ['reading', '¶', 'blue', '从简短公告读到生活故事'],
+  ['grammar', '句', '', '20 节句型课与口语、写作任务']
 ];
 let progress;
 try {
@@ -81,11 +83,11 @@ function scramble(options) {
 }
 
 async function start() {
-  const [sounds, dialogues, words, reading, manifest] = await Promise.all(
-    ['sounds', 'dialogues', 'words', 'reading'].map(name => json('../data/' + name + '.json'))
+  const [sounds, dialogues, words, reading, grammar, manifest] = await Promise.all(
+    ['sounds', 'dialogues', 'words', 'reading', 'grammar'].map(name => json('../data/' + name + '.json'))
       .concat(json('../audio/manifest.json').catch(() => ({})))
   );
-  const corpus = {sounds, dialogues, words, reading};
+  const corpus = {sounds, dialogues, words, reading, grammar};
   const player = makePlayer(manifest, notice);
   const audioCount = audioItems(corpus).filter(text => Object.hasOwn(manifest, text)).length;
 
@@ -95,11 +97,18 @@ async function start() {
     return group;
   }
 
-  function row([text, meaning], vocabulary = false) {
+  function row([text, meaning, pos, example, translation], vocabulary = false) {
     const item = el('div', 'row');
     const content = el('div');
     const actions = audioButtons(text);
     content.append(vi(text), el('p', 'muted', meaning));
+    if (vocabulary && pos && example) {
+      const tag = el('span', 'pill', pos);
+      content.insertBefore(tag, content.children[1]);
+      const exampleBox = el('div');
+      exampleBox.append(el('p', 'muted', '例句'), vi(example), el('p', 'muted', translation), audioButtons(example));
+      content.append(exampleBox);
+    }
     if (vocabulary) {
       const add = button(progress.cards.some(card => card[0] === text) ? '已收藏' : '收藏', () => {
         const existing = progress.cards.findIndex(card => card[0] === text);
@@ -197,14 +206,21 @@ async function start() {
       levels.append(card);
     }
     path.append(levels);
+    const checkpoints = panel('完成 A1–A2 后自测');
+    checkpoints.append(
+      el('p', '', 'A1：在没有中文提示时，用越南语自我介绍、完成点单、问路，并读懂时刻或价格。'),
+      el('p', '', 'A2：听一遍改约或配送对话，复述时间、地点和条件；读一条公告并说明变动；写一条 5–7 句消息解释情况并提出安排。'),
+      link('练习句型与口语 →', 'grammar', 'button')
+    );
+    path.append(checkpoints);
     app.append(hero, section, path);
   }
 
   function phonetics() {
     const info = el('div', 'panel');
     info.append(el('p', 'muted', audioCount
-      ? '已配置 ' + audioCount + ' 条预生成语音。未生成的条目会尝试使用设备语音。'
-      : '南部示范音频尚未配置。播放将尝试使用设备的越南语语音，口音取决于设备。'));
+      ? '已配置 ' + audioCount + ' 条预生成语音。其余条目可在线合成。'
+      : '点击播放即可在线合成南部示范语音。首次合成可能需要几秒。'));
     info.append(button('停止播放', () => player.stop()));
     app.append(info);
     const alphabet = panel('29 个字母');
@@ -226,27 +242,23 @@ async function start() {
     }
     tones.append(grid);
     const spelling = panel('听音辨调');
-    spelling.append(el('p', 'muted', '本练习使用预生成音频。hỏi 与 ngã 归为一组选项。'));
-    const targets = sounds.tones.filter(tone => Object.hasOwn(manifest, tone[1]));
-    if (targets.length >= 2) {
-      const task = el('div');
-      const previous = {value: null};
-      function next() {
-        task.replaceChildren();
-        const available = targets.filter(tone => tone !== previous.value);
-        const target = available[Math.floor(Math.random() * available.length)];
-        previous.value = target;
-        const controls = el('div', 'actions');
-        controls.append(button('听题', () => player.play(target[1], false, true)), button('换一题', next));
-        const options = ['ngang', 'huyền', 'sắc', 'hỏi / ngã', 'nặng'];
-        const answer = ['hỏi', 'ngã'].includes(target[0]) ? 'hỏi / ngã' : target[0];
-        task.append(controls, questions([['听到的是哪种声调？', options, options.indexOf(answer), '例词为 ' + target[1] + '。']], 'tone-listening'));
-      }
-      next();
-      spelling.append(task);
-    } else {
-      spelling.append(el('p', 'muted', '生成至少两条声调示范音频后即可开始。'));
+    spelling.append(el('p', 'muted', '本练习使用南部示范音频。hỏi 与 ngã 归为一组选项。'));
+    const targets = sounds.tones;
+    const task = el('div');
+    const previous = {value: null};
+    function next() {
+      task.replaceChildren();
+      const available = targets.filter(tone => tone !== previous.value);
+      const target = available[Math.floor(Math.random() * available.length)];
+      previous.value = target;
+      const controls = el('div', 'actions');
+      controls.append(button('听题', () => player.play(target[1], false, true)), button('换一题', next));
+      const options = ['ngang', 'huyền', 'sắc', 'hỏi / ngã', 'nặng'];
+      const answer = ['hỏi', 'ngã'].includes(target[0]) ? 'hỏi / ngã' : target[0];
+      task.append(controls, questions([['听到的是哪种声调？', options, options.indexOf(answer), '例词为 ' + target[1] + '。']], 'tone-listening'));
     }
+    next();
+    spelling.append(task);
     app.append(alphabet, tones, spelling);
     for (const topic of sounds.topics) {
       const section = panel(topic.title);
@@ -288,7 +300,7 @@ async function start() {
         const section = el('article', 'panel');
         section.append(el('span', 'pill', item.level), el('h2', '', item.title));
         if (item.tip) section.append(el('p', 'muted', item.tip));
-        if (kind !== 'words') {
+        if (kind !== 'words' && kind !== 'grammar') {
           const actions = el('div', 'actions');
           actions.append(button('播放全文', () => player.play(rows.map(pair => pair[0]).join(' '))), button('停止播放', () => player.stop()));
           section.append(actions);
@@ -303,6 +315,11 @@ async function start() {
           translation.append(el('summary', '', '展开中文译文'), ...rows.map(pair => el('p', '', pair[1])));
           section.append(translation);
         } else rows.forEach(pair => section.append(row(pair, kind === 'words')));
+        if (item.task) {
+          const practice = el('div', 'quiz');
+          practice.append(el('h3', '', '开口或写作'), el('p', '', item.task));
+          section.append(practice);
+        }
         if (item.quiz) section.append(questions(item.quiz, item.id));
         listing.append(section);
       }
